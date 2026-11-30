@@ -14,6 +14,9 @@ on:
       franja:
         description: "solo con hoy: manana o tarde"
         default: manana
+      fecha:
+        description: "solo con hoy: AAAA-MM-DD (vacío = hoy en Madrid)"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -32,9 +35,10 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           ACCION: ${{ github.event.inputs.accion || 'auto' }}
           FRANJA: ${{ github.event.inputs.franja || 'manana' }}
+          FECHA: ${{ github.event.inputs.fecha || '' }}
         run: |
           if [ "$ACCION" = "hoy" ]; then
-            python3 publicador/publicar.py hoy --publicar --franja "$FRANJA"
+            python3 publicador/publicar.py hoy --publicar --franja "$FRANJA" ${FECHA:+--fecha "$FECHA"}
           else
             python3 publicador/publicar.py "$ACCION"
           fi
