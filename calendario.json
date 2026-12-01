@@ -218,7 +218,7 @@
    "archivos": [
     "reels/2026-12-01-manana/reel.mp4"
    ],
-   "aprobado": false,
+   "aprobado": true,
    "franja": "manana",
    "portada": "reels/2026-12-01-manana/portada.jpg",
    "producido": "2026-11-25"
@@ -241,7 +241,7 @@
     "carruseles/2026-12-01-tarde/08.jpg",
     "carruseles/2026-12-01-tarde/09.jpg"
    ],
-   "aprobado": false,
+   "aprobado": true,
    "franja": "tarde",
    "producido": "2026-11-25"
   },
@@ -253,7 +253,7 @@
    "tema": "8 preguntas antes de cerrar fecha con un artista.",
    "caption": "Casi todos los conflictos con un bolo vienen de algo que nadie preguntó al principio. Ocho preguntas, cinco minutos de llamada, cero sorpresas.\n\nComenta ARTISTA y te paso la lista para usar en tu próxima llamada.",
    "archivos": [],
-   "aprobado": false,
+   "aprobado": true,
    "franja": "manana"
   },
   {
@@ -264,7 +264,7 @@
    "tema": "el día de un concierto, de las 10:00 a las 2:00.",
    "caption": "Un concierto empieza por la mañana y termina de madrugada. Lo que ve el público es solo la parte del medio.\n\nEnvíaselo a quien cree que tu trabajo dura hora y media.",
    "archivos": [],
-   "aprobado": false,
+   "aprobado": true,
    "franja": "tarde"
   },
   {
