@@ -175,10 +175,10 @@ def estado(a):
         r = "SIN_PIEZA"
     elif p.get("publicado"):
         r = "PUBLICADA " + str(p["publicado"])
-    elif not p.get("aprobado"):
-        r = "SIN_OK"
     elif not (p.get("archivos") or any(v.get("archivos") for v in p.get("variantes", []))):
         r = "SIN_ARCHIVOS"
+    elif not p.get("aprobado"):
+        r = "SIN_OK"
     else:
         r = "PENDIENTE"
     print(f"{fecha} {a.franja}: {r}")
